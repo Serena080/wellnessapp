@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EAF8F6"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="@drawable/hydration2">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/hydrationTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hydration Tracker 💧"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:textColor="#004D40"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Animated Water Image -->
+        <ImageView
+            android:id="@+id/waterAnimation"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:src="@drawable/waterme"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Progress Card -->
+        <LinearLayout
+            android:id="@+id/progressCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:elevation="8dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Today's Water Intake"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#00695C"/>
+
+            <ProgressBar
+                android:id="@+id/waterProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="20dp"
+                android:max="100"
+                android:progress="60"
+                android:layout_marginTop="15dp"/>
+
+            <TextView
+                android:id="@+id/progressText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="60% completed"
+                android:textSize="18sp"
+                android:textColor="#333333"
+                android:layout_marginTop="10dp"/>
+        </LinearLayout>
+
+        <!-- Daily Tracker Card -->
+        <LinearLayout
+            android:id="@+id/trackerCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:elevation="8dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Daily Tracker"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#00695C"/>
+
+            <TextView
+                android:id="@+id/waterCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="6 glasses / 10 glasses"
+                android:textSize="20sp"
+                android:textColor="#333333"
+                android:layout_marginTop="10dp"/>
+        </LinearLayout>
+
+        <!-- Reminder Button -->
+        <Button
+            android:id="@+id/reminderButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Set Hydration Reminder"
+            android:textSize="22sp"
+            android:backgroundTint="#4DB6AC"
+            android:textColor="#FFFFFF"/>
+
+
+
+
+
+
+
+                <!-- Image -->
+                <ImageView
+                    android:id="@+id/hydrationImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="400dp"
+                    android:src="@drawable/hydrationcheck"
+                    android:scaleType="centerCrop"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- Card 1 -->
+                <LinearLayout
+                    android:id="@+id/card1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="#FFFFFF"
+                    android:padding="16dp"
+                    android:layout_marginBottom="15dp"
+                    android:elevation="6dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Water Content in the Body"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:textColor="#00695C"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="About 60% of the human body is made of water.
+                        Water helps regulate temperature, transport nutrients, lubricate joints, and remove waste."
+                        android:textSize="18sp"
+                        android:textColor="#333333"/>
+                </LinearLayout>
+
+                <!-- Card 2 -->
+                <LinearLayout
+                    android:id="@+id/card2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="#FFFFFF"
+                    android:padding="16dp"
+                    android:layout_marginBottom="15dp"
+                    android:elevation="6dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Track Water Intake Daily"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:textColor="#00695C"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="• Carry a reusable bottle\n•
+                        Drink water every 2 hours\n•
+                        Set reminders on your phone\n•
+                        Monitor urine color (light yellow means good hydration)"
+                        android:textSize="18sp"
+                        android:textColor="#333333"/>
+                </LinearLayout>
+
+
+
+
+                <!-- Card 3 -->
+                <LinearLayout
+                    android:id="@+id/card3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="#FFFFFF"
+                    android:padding="16dp"
+                    android:layout_marginBottom="15dp"
+                    android:elevation="6dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Hydration in Different Circumstances"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:textColor="#00695C"/>
+
+                    <ImageView
+                        android:id="@+id/hydrationImage"
+                        android:layout_width="match_parent"
+                        android:layout_height="300dp"
+                        android:src="@drawable/hydrationo"
+                        android:scaleType="centerCrop"
+                        android:layout_marginBottom="20dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="• During exercise: increase intake\n•
+                        In hot weather: drink more frequently\n•
+                        When sick: replace lost fluids\n•
+                        Morning hydration improves metabolism"
+                        android:textSize="18sp"
+                        android:textColor="#333333"/>
+
+
+                </LinearLayout>
+
+
+
+
+
+    </LinearLayout>
+
+</ScrollView>

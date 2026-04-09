@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4FFF8">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="@drawable/wallpapergym">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/exerciseTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Exercise Dashboard 💪"
+            android:textAlignment="center"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:textColor="#052A26"
+            android:background="@drawable/shape"
+            android:padding="12dp"/>
+
+        <!-- Steps Tracker -->
+        <LinearLayout
+            android:id="@+id/stepsCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#89D8DB"
+            android:padding="16dp"
+            android:elevation="6dp"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Daily Step Tracker 🚶"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#00695C"/>
+
+            <ProgressBar
+                android:id="@+id/stepProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="20dp"
+                android:max="10000"
+                android:progress="4500"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:id="@+id/stepText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4500 / 10000 steps"
+                android:textSize="18sp"/>
+        </LinearLayout>
+        <!-- Live Step Counter -->
+        <LinearLayout
+            android:id="@+id/liveStepCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#89D8DB"
+            android:padding="16dp"
+            android:elevation="6dp"
+            android:layout_marginTop="15dp">
+
+            <TextView
+                android:text="Live Step Counter 🚶"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#00695C"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/liveSteps"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 steps"
+                android:textSize="22sp"
+                android:textColor="#05311C"/>
+        </LinearLayout>
+
+        <!-- Fat Calculator -->
+        <LinearLayout
+            android:id="@+id/fatCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#89D8DB"
+            android:padding="16dp"
+            android:elevation="6dp"
+            android:layout_marginTop="15dp">
+
+            <EditText
+                android:id="@+id/weightInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter weight kg"
+                android:textColor="#05311C"/>
+
+            <EditText
+                android:id="@+id/heightInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter height m"
+                android:textColor="#05311C"/>
+
+            <Button
+                android:id="@+id/calculateFat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Calculate Fat %"
+                android:textColor="#05311C"/>
+
+            <TextView
+                android:id="@+id/fatResult"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fat % Result"
+                android:textColor="#05311C"/>
+        </LinearLayout>
+
+        <!-- Workout Timer -->
+        <LinearLayout
+            android:id="@+id/timerCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#89D8DB"
+            android:padding="16dp"
+            android:elevation="6dp"
+            android:layout_marginTop="15dp">
+
+            <TextView
+                android:id="@+id/timerText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="30"
+                android:textSize="32sp"
+                android:textColor="#05311C"/>
+
+            <Button
+                android:id="@+id/startTimer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Start Workout Timer"/>
+        </LinearLayout>
+
+        <!-- AI Coach -->
+        <Button
+            android:id="@+id/coachButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AI Coach Speak 🎙️"
+            android:layout_marginTop="20dp"
+            android:textColor="#05311C"/>
+
+        <!-- Body Workouts -->
+        <LinearLayout
+            android:id="@+id/workoutCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#89D8DB"
+            android:padding="16dp"
+            android:elevation="6dp"
+            android:layout_marginTop="15dp">
+
+            <TextView
+                android:text="Body Part Workouts 🏋️"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#092422"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="• Legs: Squats, Lunges\n• Arms: Push-ups, Dumbbell curls\n• Core: Planks, Sit-ups\n• Back: Deadlifts, Superman holds"
+                android:textSize="18sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#05311C"/>
+        </LinearLayout>
+
+        <!-- Weight Tracker -->
+        <LinearLayout
+            android:id="@+id/weightCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#89D8DB"
+            android:padding="16dp"
+            android:elevation="6dp"
+            android:layout_marginTop="15dp">
+
+            <TextView
+                android:text="Body Weight and Fat Tracker ⚖️"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#0D2825"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                />
+
+            <TextView
+                android:text="Weight: 68kg\nBody Fat: 22%"
+                android:textSize="18sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#05311C"/>
+        </LinearLayout>
+
+        <!-- Checklist -->
+        <LinearLayout
+            android:id="@+id/checklistCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#89D8DB"
+            android:padding="16dp"
+            android:elevation="6dp"
+            android:layout_marginTop="15dp">
+
+            <TextView
+                android:text="Improvement Checklist ✅"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#0A1D1B"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <CheckBox
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:text="Improve posture"
+                android:textColor="#05311C"/>
+
+            <CheckBox
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:text="Increase flexibility"
+                android:textColor="#05311C"/>
+
+            <CheckBox
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:text="Build endurance"
+                android:textColor="#05311C"/>
+
+            <CheckBox
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:text="Enhance balance"
+                android:textColor="#05311C"/>
+
+            <CheckBox
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:text="Strengthen core"
+                android:textColor="#05311C"/>
+
+            <CheckBox
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:text="Boost stamina"
+                android:textColor="#05311C"/>
+
+            <CheckBox
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:text="Reduce stress"
+                android:textColor="#05311C"/>
+
+            <CheckBox
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:text="Improve posture"
+                android:textColor="#05311C"/>
+
+            <CheckBox
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:text="Increase flexibility"
+                android:textColor="#05311C"/>
+        </LinearLayout>
+
+        <!-- Equipment -->
+        <LinearLayout
+            android:id="@+id/equipmentCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#89D8DB"
+            android:padding="16dp"
+            android:elevation="6dp"
+            android:layout_marginTop="15dp">
+
+            <TextView
+                android:text="Workout Equipment 🏋️‍♂️"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#0B1615"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:text="• Dumbbells\n• Resistance bands\n• Yoga mat\n• Jump rope"
+                android:textSize="18sp"
+                android:textColor="#05311C"/>
+        </LinearLayout>
+
+        <!-- Full Plan -->
+        <LinearLayout
+            android:id="@+id/planCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#89D8DB"
+            android:padding="16dp"
+            android:elevation="6dp"
+            android:layout_marginTop="15dp">
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:text="Weekly Workout Plan 📅"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#0B1A18"/>
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:text="Mon: Cardio\nTue: Strength\nWed: Core\nThu: Yoga\nFri: Legs\nSat: Full body\nSun: Recovery"
+                android:textSize="18sp"
+                android:textColor="#05311C"/>
+        </LinearLayout>
+
+        <!-- Assistant -->
+        <LinearLayout
+            android:id="@+id/assistantCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#89D8DB"
+            android:padding="16dp"
+            android:elevation="6dp"
+            android:layout_marginTop="15dp">
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:text="Personalized Assistant 🤖"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#08100F"/>
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:text="Suggested today: 20 min brisk walk + stretching"
+                android:textSize="18sp"
+                android:textColor="#05311C"/>
+        </LinearLayout>
+        <!-- Calories Burned Calculator -->
+        <LinearLayout
+            android:id="@+id/calorieCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="15dp"
+            android:padding="16dp"
+            android:background="#89D8DB"
+            android:elevation="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Calories Burned 🔥"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#091211"/>
+
+            <EditText
+                android:id="@+id/minutesInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter workout minutes"
+                android:textColor="#05311C"/>
+
+            <Button
+                android:id="@+id/calculateCalories"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Calculate Calories"
+                android:textColor="#05311C"/>
+
+            <TextView
+                android:id="@+id/calorieResult"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Calories result"
+                android:textColor="#05311C"/>
+        </LinearLayout>
+
+        <!-- Heart Rate Monitor -->
+        <LinearLayout
+            android:id="@+id/heartCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="15dp"
+            android:padding="16dp"
+            android:background="#89D8DB"
+            android:elevation="8dp">
+
+            <TextView
+                android:text="Heart Rate ❤️"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#07100F"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <ProgressBar
+                android:id="@+id/heartProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="20dp"
+                android:max="180"
+                android:progress="78"/>
+
+            <TextView
+                android:id="@+id/heartText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="78 BPM"
+                android:textColor="#05311C"/>
+        </LinearLayout>
+
+        <!-- Animated Weight Graph -->
+        <LinearLayout
+            android:id="@+id/graphCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="15dp"
+            android:padding="16dp"
+            android:background="#89D8DB"
+            android:elevation="8dp">
+
+            <TextView
+                android:text="Weight Progress Graph 📈"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#111D1C"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <ProgressBar
+                android:id="@+id/weightGraph"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="25dp"
+                android:max="100"
+                android:progress="68"
+                android:textColor="#05311C"/>
+        </LinearLayout>
+
+        <!-- Smart Workout Planner -->
+        <LinearLayout
+            android:id="@+id/smartPlanner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="15dp"
+            android:padding="16dp"
+            android:background="#89D8DB"
+            android:elevation="8dp">
+
+            <TextView
+                android:text="Smart Workout Planner 🤖"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#0B1B19"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <Spinner
+                android:id="@+id/workoutSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/plannerResult"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select goal to get plan"
+                android:textColor="#05311C"/>
+        </LinearLayout>
+
+        <!-- Time Preferences -->
+        <LinearLayout
+            android:id="@+id/timeCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#89D8DB"
+            android:padding="16dp"
+            android:elevation="6dp"
+            android:layout_marginTop="15dp">
+
+            <TextView
+                android:text="Best Workout Times ⏰"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#0A1B19"
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"/>
+
+            <TextView
+                android:text="Morning: Cardio\nAfternoon: Strength\nEvening: Yoga / Stretching"
+                android:textSize="18sp"
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:textColor="#05311C"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

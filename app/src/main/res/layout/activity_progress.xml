@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F5F0"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/progressgym">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Track Progress 📊"
+            android:textAlignment="center"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:textColor="#052A26"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Weight Progress -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F5F5DC"
+            android:padding="16dp"
+            android:elevation="8dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Weight Progress Graph 📈"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#00695C"/>
+
+            <ProgressBar
+                android:id="@+id/weightProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="20dp"
+                android:max="100"
+                android:progress="68"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="68% achieved"
+                android:textColor="#0A1B19"/>
+        </LinearLayout>
+
+        <!-- Fat Loss Pie Placeholder -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F5F5DC"
+            android:padding="16dp"
+            android:elevation="8dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Fat Loss Distribution 🥧"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#00695C"/>
+
+            <ProgressBar
+                android:id="@+id/fatLossProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="20dp"
+                android:max="100"
+                android:progress="45"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="45% fat loss completed"
+                android:textColor="#0A1B19"/>
+        </LinearLayout>
+
+        <!-- Areas To Improve -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F5F5DC"
+            android:padding="16dp"
+            android:elevation="8dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Areas To Improve 🎯"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#00695C"/>
+
+            <CheckBox
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Increase cardio"
+                android:textColor="#0A1B19"/>
+
+            <CheckBox
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Improve hydration"
+                android:textColor="#0A1B19"/>
+
+
+            <CheckBox
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sleep earlier"
+                android:textColor="#0A1B19"/>
+
+            <CheckBox
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Reduce sugar intake"
+                android:textColor="#0A1B19"/>
+        </LinearLayout>
+
+        <!-- Days Left -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F5F5DC"
+            android:padding="16dp"
+            android:elevation="8dp"
+            android:layout_marginBottom="15dp">
+
+            <ImageView
+
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:src="@drawable/bodyconstruction"
+                android:scaleType="centerCrop"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Days Left To Dream Body ⏳"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#00695C"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="84 days remaining"
+                android:textColor="#0A1B19"/>
+        </LinearLayout>
+
+        <!-- Achieved Days -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F5F5DC"
+            android:padding="16dp"
+            android:elevation="8dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Progress Timeline 📅"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#00695C"/>
+
+            <ImageView
+
+                android:layout_width="match_parent"
+                android:layout_height="500dp"
+                android:src="@drawable/progresscalender"
+                android:scaleType="centerCrop"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="45 days completed"
+                android:textColor="#0A1B19"/>
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1 month 15 days achieved"
+                android:textColor="#0A1B19"/>
+        </LinearLayout>
+
+        <!-- Workout Time -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F5F5DC"
+            android:padding="16dp"
+            android:elevation="8dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Total Workout Time ⏱️"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#00695C"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Total: 42 hours"
+                android:textColor="#0A1B19"/>
+        </LinearLayout>
+
+        <!-- Rest -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F5F5DC"
+            android:padding="16dp"
+            android:elevation="8dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rest and Breaks 😴"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#00695C"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="12 rest days taken"
+                android:textColor="#0A1B19"/>
+        </LinearLayout>
+
+        <!-- Heart Rate -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F5F5DC"
+            android:padding="16dp"
+            android:elevation="8dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Heart Rate Change ❤️"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#00695C"/>
+
+            <ProgressBar
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="20dp"
+                android:max="180"
+                android:progress="75"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Reduced from 92 BPM to 75 BPM"
+                android:textColor="#0A1B19"/>
+        </LinearLayout>
+
+        <!-- Cholesterol -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F5F5DC"
+            android:padding="16dp"
+            android:elevation="8dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cholesterol Reduction 🩺"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#00695C"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Lost 18 mg/dL"
+                android:textColor="#0A1B19"/>
+        </LinearLayout>
+
+        <!-- Workout Plan -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F5F5DC"
+            android:padding="16dp"
+            android:elevation="8dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Workout Plan Schedule 🗓️"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#00695C"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Month 1: Fat burn"
+                android:textColor="#0A1B19"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Month 2: Strength build"
+                android:textColor="#0A1B19"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Month 3: Lean muscle"
+                android:textColor="#0A1B19"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
